@@ -40,6 +40,13 @@ namespace SchoolTestingApp
                 return;
             }
 
+            if (string.IsNullOrEmpty(password))
+            {
+                MessageBox.Show("Пароль не может быть пустым!", "Ошибка",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
             string connectionString = System.Configuration.ConfigurationManager
                 .AppSettings["ConnectionString"];
 
