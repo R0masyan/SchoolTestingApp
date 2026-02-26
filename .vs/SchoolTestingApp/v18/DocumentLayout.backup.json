@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|c:\\users\\elgel\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\schooltestingapp\\schooltestingapp\\reviewtasksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\schooltestingapp\\reviewtasksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\reviewtasksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -46,12 +46,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
@@ -79,8 +75,7 @@
               "RelativeToolTip": "SchoolTestingApp\\ReviewTasksForm.cs",
               "ViewState": "AgIAAEgAAAAAAAAAAAAuwF8AAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-13T08:56:43.437Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-13T08:56:43.437Z"
             },
             {
               "$type": "Document",

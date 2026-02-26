@@ -21,6 +21,7 @@ namespace SchoolTestingApp
             createTestForm.ShowDialog();
         }
 
+
         private void btnViewResults_Click(object sender, EventArgs e)
         {
             var viewResultsForm = new ViewResultsForm();
@@ -84,6 +85,7 @@ namespace SchoolTestingApp
             btnViewResults.Click += btnViewResults_Click;
             this.Controls.Add(btnViewResults);
 
+
             btnViewOwnTests = new Button
             {
                 Text = "Мои тесты",
@@ -106,6 +108,7 @@ namespace SchoolTestingApp
             btnLogout.Click += btnLogout_Click;
             this.Controls.Add(btnLogout);
 
+            // Изменен интерфейс кнопки - 2025-01-XX
             btnCreateTask = new Button
             {
                 Text = "Создать задание",
