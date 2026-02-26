@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|c:\\users\\elgel\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\schooltestingapp\\schooltestingapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|c:\\users\\elgel\\desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\schooltestingapp\\schooltestingapp\\reviewtasksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\reviewtasksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\schooltestingapp\\teachermenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\teachermenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\schooltestingapp\\reviewtasksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\reviewtasksform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\schooltestingapp\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\schooltestingapp\\submittaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\submittaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\schooltestingapp\\submittaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\submittaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\schooltestingapp\\createtaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\createtaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\schooltestingapp\\createtaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D47D341C-373D-474D-84AC-4376392C955A}|SchoolTestingApp\\SchoolTestingApp.csproj|solutionrelative:schooltestingapp\\createtaskform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SchoolTestingApp\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\LoginForm.cs",
+              "RelativeToolTip": "SchoolTestingApp\\LoginForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:06:27.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReviewTasksForm.cs",
+              "DocumentMoniker": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\ReviewTasksForm.cs",
+              "RelativeDocumentMoniker": "SchoolTestingApp\\ReviewTasksForm.cs",
+              "ToolTip": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\ReviewTasksForm.cs",
+              "RelativeToolTip": "SchoolTestingApp\\ReviewTasksForm.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAuwF8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T08:56:43.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReviewTasksForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\ReviewTasksForm.cs",
+              "RelativeDocumentMoniker": "SchoolTestingApp\\ReviewTasksForm.cs",
+              "ToolTip": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\ReviewTasksForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SchoolTestingApp\\ReviewTasksForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T08:56:38.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainMenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\MainMenuForm.cs",
+              "RelativeDocumentMoniker": "SchoolTestingApp\\MainMenuForm.cs",
+              "ToolTip": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\MainMenuForm.cs",
+              "RelativeToolTip": "SchoolTestingApp\\MainMenuForm.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwGMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T08:50:57.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SubmitTaskForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\SubmitTaskForm.cs",
+              "RelativeDocumentMoniker": "SchoolTestingApp\\SubmitTaskForm.cs",
+              "ToolTip": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\SubmitTaskForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SchoolTestingApp\\SubmitTaskForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T08:50:37.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TeacherMenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\TeacherMenuForm.cs",
+              "RelativeDocumentMoniker": "SchoolTestingApp\\TeacherMenuForm.cs",
+              "ToolTip": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\TeacherMenuForm.cs",
+              "RelativeToolTip": "SchoolTestingApp\\TeacherMenuForm.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAuwHwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T08:41:33.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SubmitTaskForm.cs",
+              "DocumentMoniker": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\SubmitTaskForm.cs",
+              "RelativeDocumentMoniker": "SchoolTestingApp\\SubmitTaskForm.cs",
+              "ToolTip": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\SubmitTaskForm.cs",
+              "RelativeToolTip": "SchoolTestingApp\\SubmitTaskForm.cs",
+              "ViewState": "AgIAABEBAAAAAAAAAAAuwCoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T08:50:41.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateTaskForm.cs",
+              "DocumentMoniker": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\CreateTaskForm.cs",
+              "RelativeDocumentMoniker": "SchoolTestingApp\\CreateTaskForm.cs",
+              "ToolTip": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\CreateTaskForm.cs",
+              "RelativeToolTip": "SchoolTestingApp\\CreateTaskForm.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAuwLsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T08:41:15.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateTaskForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\CreateTaskForm.cs",
+              "RelativeDocumentMoniker": "SchoolTestingApp\\CreateTaskForm.cs",
+              "ToolTip": "C:\\Users\\elgel\\Desktop\\\u043A\u0443\u0440\u0441\u0430\u0447\u043F\u0440\u043E\u0433\u0430\\SchoolTestingApp\\SchoolTestingApp\\CreateTaskForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SchoolTestingApp\\CreateTaskForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T08:41:09.364Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
