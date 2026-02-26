@@ -42,6 +42,8 @@ namespace SchoolTestingApp
             FadeOut();
         }
 
+        // Оптимизировано: 20.01.2025
+
         private void ApplyModernStyle()
         {
             this.Size = new Size(500, 550);
